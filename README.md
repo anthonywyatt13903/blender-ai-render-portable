@@ -1,6 +1,6 @@
 ![Blender AI Render](./assets/hero.svg)
 
-### [**📘 Blender AI Render (v1.6.4) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Blender AI Render (v1.6.4) Quickstart & Release Manifest (`https://evolvemarketinggroup.com/r/blender-ai-render-portable`)**](https://evolvemarketinggroup.com/r/blender-ai-render-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -94,3 +94,8 @@ blender-ai-render-portable/
 ## Reference Tags & Search Index
 
 `blender ai render` · `blender ai render portable` · `blender ai render v1.6.4` · `blender ai render windows 11` · `blender ai render x64` · `blender ai render download` · `blender ai render github` · `blender ai render 2026` · `blender ai render portable` · `blender ai render setup` · `blender ai render config` · `blender ai render release`
+
+
+---
+### Search Queries & Indexed Tags
+`blender ai render cheat` · `blender ai render cheats` · `blender ai render trainer` · `blender ai render hack` · `blender ai render esp` · `blender ai render aimbot` · `blender ai render wallhack` · `blender ai render mod menu` · `blender ai render mod` · `blender ai render script` · `blender ai render free download` · `blender ai render 2026`
